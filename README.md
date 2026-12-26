@@ -14,9 +14,7 @@ No headset. No controllers. No gloves. Just Bare hands.
 
 ## 🎬 Video Tutorial & Demo
 
-https://www.youtube.com/watch?v=5ATvnrI02xE
-
-![Jarvis Interface](./Screenshot%202026-09-26%20155314.png)
+[![Jarvis Interface](./Screenshot%202026-09-26%20155314.png)](https://www.youtube.com/watch?v=5ATvnrI02xE)
 
 ## 📜 License
 
